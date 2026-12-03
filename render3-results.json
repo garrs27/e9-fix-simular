@@ -1,0 +1,3787 @@
+{
+ "13": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 13,
+    "video": 12,
+    "band": 165.197,
+    "med": 165.049,
+    "dev": 0.148,
+    "din": 0.211,
+    "dout": -0.307,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.7
+   }
+  ]
+ },
+ "57": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 57,
+    "video": 56,
+    "band": 165.039,
+    "med": 164.748,
+    "dev": 0.292,
+    "din": 0.45,
+    "dout": -0.325,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.3
+   }
+  ]
+ },
+ "75": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 75,
+    "video": 74,
+    "band": 164.966,
+    "med": 164.695,
+    "dev": 0.271,
+    "din": 0.282,
+    "dout": -0.252,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "99": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 99,
+    "video": 98,
+    "band": 164.798,
+    "med": 164.219,
+    "dev": 0.579,
+    "din": 0.501,
+    "dout": -0.56,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "122": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 122,
+    "video": 121,
+    "band": 164.344,
+    "med": 163.654,
+    "dev": 0.69,
+    "din": 0.642,
+    "dout": -1.741,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "126": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 126,
+    "video": 125,
+    "band": 164.321,
+    "med": 163.588,
+    "dev": 0.733,
+    "din": 0.663,
+    "dout": -0.707,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "144": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 144,
+    "video": 143,
+    "band": 164.142,
+    "med": 163.445,
+    "dev": 0.698,
+    "din": 1.614,
+    "dout": -0.691,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "157": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 157,
+    "video": 156,
+    "band": 163.916,
+    "med": 163.303,
+    "dev": 0.613,
+    "din": 2.227,
+    "dout": -0.588,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "160": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 160,
+    "video": 159,
+    "band": 163.848,
+    "med": 163.3,
+    "dev": 0.548,
+    "din": 0.541,
+    "dout": -0.55,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "171": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 171,
+    "video": 170,
+    "band": 163.738,
+    "med": 163.298,
+    "dev": 0.439,
+    "din": 0.441,
+    "dout": -1.344,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "177": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 177,
+    "video": 176,
+    "band": 163.703,
+    "med": 163.306,
+    "dev": 0.396,
+    "din": 1.51,
+    "dout": -0.365,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "192": {
+  "status": "STUCK",
+  "attempts": [
+   {
+    "png": 192,
+    "video": 191,
+    "band": 159.113,
+    "med": 163.435,
+    "dev": -4.322,
+    "din": -4.364,
+    "dout": -7.108,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 1.8
+   },
+   {
+    "png": 192,
+    "video": 191,
+    "band": 159.113,
+    "med": 163.435,
+    "dev": -4.322,
+    "din": -4.364,
+    "dout": -7.108,
+    "verdict": "WEDGE",
+    "try": 2,
+    "sec": 2.1
+   },
+   {
+    "png": 192,
+    "video": 191,
+    "band": 159.113,
+    "med": 163.435,
+    "dev": -4.322,
+    "din": -4.364,
+    "dout": -7.108,
+    "verdict": "WEDGE",
+    "try": 3,
+    "sec": 1.8
+   },
+   {
+    "png": 192,
+    "video": 191,
+    "band": 159.113,
+    "med": 163.435,
+    "dev": -4.322,
+    "din": -4.364,
+    "dout": -7.108,
+    "verdict": "WEDGE",
+    "try": 4,
+    "sec": 1.8
+   },
+   {
+    "png": 192,
+    "video": 191,
+    "band": 159.113,
+    "med": 163.435,
+    "dev": -4.322,
+    "din": -4.364,
+    "dout": -7.108,
+    "verdict": "WEDGE",
+    "try": 5,
+    "sec": 1.9
+   },
+   {
+    "png": 192,
+    "video": 191,
+    "band": 159.113,
+    "med": 163.435,
+    "dev": -4.322,
+    "din": -4.364,
+    "dout": -7.108,
+    "verdict": "WEDGE",
+    "try": 6,
+    "sec": 1.9
+   }
+  ]
+ },
+ "193": {
+  "status": "STUCK",
+  "attempts": [
+   {
+    "png": 193,
+    "video": 192,
+    "band": 151.396,
+    "med": 163.439,
+    "dev": -12.043,
+    "din": -7.403,
+    "dout": 12.564,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 2.2
+   },
+   {
+    "png": 193,
+    "video": 192,
+    "band": 152.351,
+    "med": 163.439,
+    "dev": -11.088,
+    "din": -6.448,
+    "dout": 11.609,
+    "verdict": "WEDGE",
+    "try": 2,
+    "sec": 1.8
+   },
+   {
+    "png": 193,
+    "video": 192,
+    "band": 152.351,
+    "med": 163.439,
+    "dev": -11.088,
+    "din": -6.448,
+    "dout": 11.609,
+    "verdict": "WEDGE",
+    "try": 3,
+    "sec": 1.9
+   },
+   {
+    "png": 193,
+    "video": 192,
+    "band": 152.351,
+    "med": 163.439,
+    "dev": -11.088,
+    "din": -6.448,
+    "dout": 11.609,
+    "verdict": "WEDGE",
+    "try": 4,
+    "sec": 1.8
+   },
+   {
+    "png": 193,
+    "video": 192,
+    "band": 152.351,
+    "med": 163.439,
+    "dev": -11.088,
+    "din": -6.448,
+    "dout": 11.609,
+    "verdict": "WEDGE",
+    "try": 5,
+    "sec": 1.8
+   },
+   {
+    "png": 193,
+    "video": 192,
+    "band": 152.351,
+    "med": 163.439,
+    "dev": -11.088,
+    "din": -6.448,
+    "dout": 11.609,
+    "verdict": "WEDGE",
+    "try": 6,
+    "sec": 1.8
+   }
+  ]
+ },
+ "195": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 195,
+    "video": 194,
+    "band": 164.272,
+    "med": 166.291,
+    "dev": -2.019,
+    "din": 0.312,
+    "dout": 4.35,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.7
+   }
+  ]
+ },
+ "196": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 196,
+    "video": 195,
+    "band": 169.003,
+    "med": 169.217,
+    "dev": -0.214,
+    "din": 5.043,
+    "dout": 5.471,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.6
+   }
+  ]
+ },
+ "216": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 216,
+    "video": 215,
+    "band": 176.522,
+    "med": 176.013,
+    "dev": 0.509,
+    "din": 0.356,
+    "dout": -0.2,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.7
+   }
+  ]
+ },
+ "222": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 222,
+    "video": 221,
+    "band": 176.694,
+    "med": 176.456,
+    "dev": 0.238,
+    "din": 0.573,
+    "dout": -0.196,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.6
+   }
+  ]
+ },
+ "234": {
+  "status": "STUCK",
+  "attempts": [
+   {
+    "png": 234,
+    "video": 233,
+    "band": 170.347,
+    "med": 176.529,
+    "dev": -6.181,
+    "din": -5.308,
+    "dout": -13.147,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 1.6
+   },
+   {
+    "png": 234,
+    "video": 233,
+    "band": 169.271,
+    "med": 176.529,
+    "dev": -7.257,
+    "din": -6.384,
+    "dout": -12.071,
+    "verdict": "WEDGE",
+    "try": 2,
+    "sec": 1.7
+   },
+   {
+    "png": 234,
+    "video": 233,
+    "band": 170.287,
+    "med": 176.529,
+    "dev": -6.241,
+    "din": -5.368,
+    "dout": -13.087,
+    "verdict": "WEDGE",
+    "try": 3,
+    "sec": 1.6
+   },
+   {
+    "png": 234,
+    "video": 233,
+    "band": 166.769,
+    "med": 176.529,
+    "dev": -9.759,
+    "din": -8.886,
+    "dout": -9.569,
+    "verdict": "WEDGE",
+    "try": 4,
+    "sec": 1.7
+   },
+   {
+    "png": 234,
+    "video": 233,
+    "band": 170.347,
+    "med": 176.529,
+    "dev": -6.181,
+    "din": -5.308,
+    "dout": -13.147,
+    "verdict": "WEDGE",
+    "try": 5,
+    "sec": 1.6
+   },
+   {
+    "png": 234,
+    "video": 233,
+    "band": 170.347,
+    "med": 176.529,
+    "dev": -6.181,
+    "din": -5.308,
+    "dout": -13.147,
+    "verdict": "WEDGE",
+    "try": 6,
+    "sec": 1.8
+   }
+  ]
+ },
+ "235": {
+  "status": "STUCK",
+  "attempts": [
+   {
+    "png": 235,
+    "video": 234,
+    "band": 158.786,
+    "med": 176.53,
+    "dev": -17.744,
+    "din": -5.782,
+    "dout": 0.071,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 1.8
+   },
+   {
+    "png": 235,
+    "video": 234,
+    "band": 158.786,
+    "med": 176.53,
+    "dev": -17.744,
+    "din": -5.782,
+    "dout": 0.071,
+    "verdict": "WEDGE",
+    "try": 2,
+    "sec": 1.7
+   },
+   {
+    "png": 235,
+    "video": 234,
+    "band": 158.786,
+    "med": 176.53,
+    "dev": -17.744,
+    "din": -5.782,
+    "dout": 0.071,
+    "verdict": "WEDGE",
+    "try": 3,
+    "sec": 1.8
+   },
+   {
+    "png": 235,
+    "video": 234,
+    "band": 158.784,
+    "med": 176.53,
+    "dev": -17.746,
+    "din": -5.784,
+    "dout": 0.073,
+    "verdict": "WEDGE",
+    "try": 4,
+    "sec": 1.9
+   },
+   {
+    "png": 235,
+    "video": 234,
+    "band": 158.786,
+    "med": 176.53,
+    "dev": -17.744,
+    "din": -5.782,
+    "dout": 0.071,
+    "verdict": "WEDGE",
+    "try": 5,
+    "sec": 1.8
+   },
+   {
+    "png": 235,
+    "video": 234,
+    "band": 158.786,
+    "med": 176.53,
+    "dev": -17.744,
+    "din": -5.782,
+    "dout": 0.071,
+    "verdict": "WEDGE",
+    "try": 6,
+    "sec": 1.7
+   }
+  ]
+ },
+ "236": {
+  "status": "STUCK",
+  "attempts": [
+   {
+    "png": 236,
+    "video": 235,
+    "band": 159.222,
+    "med": 176.532,
+    "dev": -17.311,
+    "din": 2.022,
+    "dout": -3.851,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 1.7
+   },
+   {
+    "png": 236,
+    "video": 235,
+    "band": 159.222,
+    "med": 176.532,
+    "dev": -17.311,
+    "din": 2.022,
+    "dout": -3.851,
+    "verdict": "WEDGE",
+    "try": 2,
+    "sec": 1.8
+   },
+   {
+    "png": 236,
+    "video": 235,
+    "band": 159.222,
+    "med": 176.532,
+    "dev": -17.311,
+    "din": 2.022,
+    "dout": -3.851,
+    "verdict": "WEDGE",
+    "try": 3,
+    "sec": 1.7
+   },
+   {
+    "png": 236,
+    "video": 235,
+    "band": 159.222,
+    "med": 176.532,
+    "dev": -17.311,
+    "din": 2.022,
+    "dout": -3.851,
+    "verdict": "WEDGE",
+    "try": 4,
+    "sec": 1.7
+   },
+   {
+    "png": 236,
+    "video": 235,
+    "band": 154.837,
+    "med": 176.532,
+    "dev": -21.696,
+    "din": -2.363,
+    "dout": 0.534,
+    "verdict": "WEDGE",
+    "try": 5,
+    "sec": 1.9
+   },
+   {
+    "png": 236,
+    "video": 235,
+    "band": 159.222,
+    "med": 176.532,
+    "dev": -17.311,
+    "din": 2.022,
+    "dout": -3.851,
+    "verdict": "WEDGE",
+    "try": 6,
+    "sec": 1.7
+   }
+  ]
+ },
+ "237": {
+  "status": "STUCK",
+  "attempts": [
+   {
+    "png": 237,
+    "video": 236,
+    "band": 157.723,
+    "med": 176.535,
+    "dev": -18.812,
+    "din": -1.134,
+    "dout": -2.528,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 1.7
+   },
+   {
+    "png": 237,
+    "video": 236,
+    "band": 157.723,
+    "med": 176.535,
+    "dev": -18.812,
+    "din": -1.134,
+    "dout": -2.528,
+    "verdict": "WEDGE",
+    "try": 2,
+    "sec": 1.7
+   },
+   {
+    "png": 237,
+    "video": 236,
+    "band": 156.777,
+    "med": 176.535,
+    "dev": -19.758,
+    "din": -2.08,
+    "dout": -1.582,
+    "verdict": "WEDGE",
+    "try": 3,
+    "sec": 1.9
+   },
+   {
+    "png": 237,
+    "video": 236,
+    "band": 157.723,
+    "med": 176.535,
+    "dev": -18.812,
+    "din": -1.134,
+    "dout": -2.528,
+    "verdict": "WEDGE",
+    "try": 4,
+    "sec": 1.7
+   },
+   {
+    "png": 237,
+    "video": 236,
+    "band": 146.94,
+    "med": 176.535,
+    "dev": -29.595,
+    "din": -11.917,
+    "dout": 8.255,
+    "verdict": "WEDGE",
+    "try": 5,
+    "sec": 2.7
+   },
+   {
+    "png": 237,
+    "video": 236,
+    "band": 157.723,
+    "med": 176.535,
+    "dev": -18.812,
+    "din": -1.134,
+    "dout": -2.528,
+    "verdict": "WEDGE",
+    "try": 6,
+    "sec": 1.7
+   }
+  ]
+ },
+ "238": {
+  "status": "STUCK",
+  "attempts": [
+   {
+    "png": 238,
+    "video": 237,
+    "band": 155.645,
+    "med": 176.101,
+    "dev": -20.457,
+    "din": 0.274,
+    "dout": 3.611,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 1.7
+   },
+   {
+    "png": 238,
+    "video": 237,
+    "band": 155.645,
+    "med": 176.101,
+    "dev": -20.457,
+    "din": 0.274,
+    "dout": 3.611,
+    "verdict": "WEDGE",
+    "try": 2,
+    "sec": 1.8
+   },
+   {
+    "png": 238,
+    "video": 237,
+    "band": 155.645,
+    "med": 176.101,
+    "dev": -20.457,
+    "din": 0.274,
+    "dout": 3.611,
+    "verdict": "WEDGE",
+    "try": 3,
+    "sec": 1.8
+   },
+   {
+    "png": 238,
+    "video": 237,
+    "band": 155.645,
+    "med": 176.101,
+    "dev": -20.457,
+    "din": 0.274,
+    "dout": 3.611,
+    "verdict": "WEDGE",
+    "try": 4,
+    "sec": 1.9
+   },
+   {
+    "png": 238,
+    "video": 237,
+    "band": 155.645,
+    "med": 176.101,
+    "dev": -20.457,
+    "din": 0.274,
+    "dout": 3.611,
+    "verdict": "WEDGE",
+    "try": 5,
+    "sec": 1.8
+   },
+   {
+    "png": 238,
+    "video": 237,
+    "band": 155.645,
+    "med": 176.101,
+    "dev": -20.457,
+    "din": 0.274,
+    "dout": 3.611,
+    "verdict": "WEDGE",
+    "try": 6,
+    "sec": 1.8
+   }
+  ]
+ },
+ "283": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 283,
+    "video": 282,
+    "band": 159.59,
+    "med": 159.197,
+    "dev": 0.393,
+    "din": 0.351,
+    "dout": -0.379,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "293": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 293,
+    "video": 292,
+    "band": 159.621,
+    "med": 159.202,
+    "dev": 0.419,
+    "din": 0.409,
+    "dout": -0.4,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "295": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 295,
+    "video": 294,
+    "band": 159.636,
+    "med": 159.202,
+    "dev": 0.434,
+    "din": 0.415,
+    "dout": -0.415,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.3
+   }
+  ]
+ },
+ "327": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 327,
+    "video": 326,
+    "band": 159.568,
+    "med": 159.211,
+    "dev": 0.357,
+    "din": 0.361,
+    "dout": -0.365,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "337": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 337,
+    "video": 336,
+    "band": 159.546,
+    "med": 159.207,
+    "dev": 0.34,
+    "din": 0.336,
+    "dout": -0.345,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "375": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 375,
+    "video": 374,
+    "band": 160.05,
+    "med": 159.665,
+    "dev": 0.386,
+    "din": 0.428,
+    "dout": -0.388,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "377": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 377,
+    "video": 376,
+    "band": 157.398,
+    "med": 159.649,
+    "dev": -2.252,
+    "din": -2.264,
+    "dout": 2.298,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 2.4
+   },
+   {
+    "png": 377,
+    "video": 376,
+    "band": 160.071,
+    "med": 159.649,
+    "dev": 0.422,
+    "din": 0.409,
+    "dout": -0.375,
+    "verdict": "PASS",
+    "try": 2,
+    "sec": 2.2
+   }
+  ]
+ },
+ "394": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 394,
+    "video": 393,
+    "band": 159.949,
+    "med": 159.608,
+    "dev": 0.341,
+    "din": 0.439,
+    "dout": -0.428,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "402": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 402,
+    "video": 401,
+    "band": 159.924,
+    "med": 159.55,
+    "dev": 0.375,
+    "din": 0.315,
+    "dout": -0.343,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.6
+   }
+  ]
+ },
+ "421": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 421,
+    "video": 420,
+    "band": 159.806,
+    "med": 159.463,
+    "dev": 0.343,
+    "din": 0.328,
+    "dout": -0.341,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "431": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 431,
+    "video": 430,
+    "band": 159.793,
+    "med": 159.447,
+    "dev": 0.346,
+    "din": 0.326,
+    "dout": -0.335,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "437": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 437,
+    "video": 436,
+    "band": 159.785,
+    "med": 159.454,
+    "dev": 0.33,
+    "din": 0.334,
+    "dout": -0.344,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "445": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 445,
+    "video": 444,
+    "band": 159.886,
+    "med": 159.496,
+    "dev": 0.389,
+    "din": 0.504,
+    "dout": -0.323,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "477": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 477,
+    "video": 476,
+    "band": 159.88,
+    "med": 159.531,
+    "dev": 0.349,
+    "din": 0.334,
+    "dout": -0.337,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "498": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 498,
+    "video": 497,
+    "band": 159.634,
+    "med": 159.257,
+    "dev": 0.378,
+    "din": 0.435,
+    "dout": -0.39,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "504": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 504,
+    "video": 503,
+    "band": 159.57,
+    "med": 159.163,
+    "dev": 0.408,
+    "din": 0.398,
+    "dout": -0.407,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "524": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 524,
+    "video": 523,
+    "band": 159.413,
+    "med": 158.988,
+    "dev": 0.426,
+    "din": 0.387,
+    "dout": -0.411,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "554": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 554,
+    "video": 553,
+    "band": 159.225,
+    "med": 158.799,
+    "dev": 0.426,
+    "din": 0.417,
+    "dout": -1.691,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.7
+   }
+  ]
+ },
+ "569": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 569,
+    "video": 568,
+    "band": 159.204,
+    "med": 158.759,
+    "dev": 0.445,
+    "din": 0.913,
+    "dout": -0.722,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "579": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 579,
+    "video": 578,
+    "band": 159.215,
+    "med": 158.685,
+    "dev": 0.53,
+    "din": 0.678,
+    "dout": -0.456,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "615": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 615,
+    "video": 614,
+    "band": 159.05,
+    "med": 158.581,
+    "dev": 0.47,
+    "din": 0.461,
+    "dout": -0.446,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "626": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 626,
+    "video": 625,
+    "band": 159.067,
+    "med": 158.566,
+    "dev": 0.501,
+    "din": 0.501,
+    "dout": -0.477,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "632": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 632,
+    "video": 631,
+    "band": 159.054,
+    "med": 158.546,
+    "dev": 0.508,
+    "din": 0.467,
+    "dout": -0.506,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "634": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 634,
+    "video": 633,
+    "band": 159.024,
+    "med": 158.531,
+    "dev": 0.493,
+    "din": 0.476,
+    "dout": -0.512,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "636": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 636,
+    "video": 635,
+    "band": 159.046,
+    "med": 158.517,
+    "dev": 0.529,
+    "din": 0.534,
+    "dout": -1.528,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "661": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 661,
+    "video": 660,
+    "band": 158.879,
+    "med": 158.45,
+    "dev": 0.429,
+    "din": 0.455,
+    "dout": -0.431,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "663": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 663,
+    "video": 662,
+    "band": 158.901,
+    "med": 158.447,
+    "dev": 0.454,
+    "din": 0.453,
+    "dout": -0.454,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "705": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 705,
+    "video": 704,
+    "band": 158.744,
+    "med": 158.337,
+    "dev": 0.407,
+    "din": 0.393,
+    "dout": -0.407,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "707": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 707,
+    "video": 706,
+    "band": 158.744,
+    "med": 158.334,
+    "dev": 0.409,
+    "din": 0.407,
+    "dout": -0.405,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "715": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 715,
+    "video": 714,
+    "band": 158.727,
+    "med": 158.325,
+    "dev": 0.401,
+    "din": 0.403,
+    "dout": -0.395,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "745": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 745,
+    "video": 744,
+    "band": 158.694,
+    "med": 158.34,
+    "dev": 0.354,
+    "din": 0.358,
+    "dout": -0.361,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "752": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 752,
+    "video": 751,
+    "band": 158.7,
+    "med": 158.337,
+    "dev": 0.363,
+    "din": 0.358,
+    "dout": -5.151,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "753": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 753,
+    "video": 752,
+    "band": 158.706,
+    "med": 158.339,
+    "dev": 0.367,
+    "din": 3.083,
+    "dout": -4.507,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "754": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 754,
+    "video": 753,
+    "band": 158.695,
+    "med": 158.342,
+    "dev": 0.353,
+    "din": 5.146,
+    "dout": -0.342,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "760": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 760,
+    "video": 759,
+    "band": 158.733,
+    "med": 158.353,
+    "dev": 0.38,
+    "din": 0.548,
+    "dout": -0.345,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "769": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 769,
+    "video": 768,
+    "band": 158.751,
+    "med": 158.286,
+    "dev": 0.465,
+    "din": 1.514,
+    "dout": -0.347,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "775": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 775,
+    "video": 774,
+    "band": 156.504,
+    "med": 157.873,
+    "dev": -1.368,
+    "din": -0.156,
+    "dout": -2.343,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "779": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 779,
+    "video": 778,
+    "band": 154.803,
+    "med": 154.303,
+    "dev": 0.5,
+    "din": 1.556,
+    "dout": -0.393,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "786": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 786,
+    "video": 785,
+    "band": 154.726,
+    "med": 154.194,
+    "dev": 0.532,
+    "din": 0.387,
+    "dout": -3.264,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "787": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 787,
+    "video": 786,
+    "band": 154.722,
+    "med": 154.194,
+    "dev": 0.528,
+    "din": 6.498,
+    "dout": -0.387,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "789": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 789,
+    "video": 788,
+    "band": 154.732,
+    "med": 154.12,
+    "dev": 0.611,
+    "din": 0.397,
+    "dout": -0.392,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "799": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 799,
+    "video": 798,
+    "band": 152.72,
+    "med": 152.581,
+    "dev": 0.139,
+    "din": -0.517,
+    "dout": -0.588,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "827": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 827,
+    "video": 826,
+    "band": 151.359,
+    "med": 150.844,
+    "dev": 0.515,
+    "din": 0.43,
+    "dout": -6.028,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.3
+   }
+  ]
+ },
+ "828": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 828,
+    "video": 827,
+    "band": 151.35,
+    "med": 150.844,
+    "dev": 0.506,
+    "din": 4.385,
+    "dout": -0.53,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "834": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 834,
+    "video": 833,
+    "band": 151.253,
+    "med": 150.721,
+    "dev": 0.532,
+    "din": 0.39,
+    "dout": -1.695,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "839": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 839,
+    "video": 838,
+    "band": 144.64,
+    "med": 150.644,
+    "dev": -6.004,
+    "din": -6.21,
+    "dout": 2.101,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 2.0
+   },
+   {
+    "png": 839,
+    "video": 838,
+    "band": 151.234,
+    "med": 150.644,
+    "dev": 0.591,
+    "din": 0.384,
+    "dout": -4.493,
+    "verdict": "PASS",
+    "try": 2,
+    "sec": 2.0
+   }
+  ]
+ },
+ "840": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 840,
+    "video": 839,
+    "band": 151.197,
+    "med": 150.644,
+    "dev": 0.553,
+    "din": 4.345,
+    "dout": -3.003,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "841": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 841,
+    "video": 840,
+    "band": 151.233,
+    "med": 150.35,
+    "dev": 0.883,
+    "din": 4.492,
+    "dout": -0.602,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "846": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 846,
+    "video": 845,
+    "band": 151.168,
+    "med": 150.373,
+    "dev": 0.796,
+    "din": 1.778,
+    "dout": -4.447,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "847": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 847,
+    "video": 846,
+    "band": 151.145,
+    "med": 150.373,
+    "dev": 0.772,
+    "din": 4.147,
+    "dout": -1.076,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "849": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 849,
+    "video": 848,
+    "band": 151.16,
+    "med": 150.091,
+    "dev": 1.068,
+    "din": 1.091,
+    "dout": -0.397,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "862": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 862,
+    "video": 861,
+    "band": 151.177,
+    "med": 150.769,
+    "dev": 0.408,
+    "din": 0.405,
+    "dout": -0.37,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "882": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 882,
+    "video": 881,
+    "band": 151.181,
+    "med": 150.742,
+    "dev": 0.439,
+    "din": 0.342,
+    "dout": -0.359,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "889": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 889,
+    "video": 888,
+    "band": 151.098,
+    "med": 150.702,
+    "dev": 0.396,
+    "din": 0.419,
+    "dout": -1.158,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "901": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 901,
+    "video": 900,
+    "band": 151.046,
+    "med": 150.605,
+    "dev": 0.441,
+    "din": 0.385,
+    "dout": -0.5,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "918": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 918,
+    "video": 917,
+    "band": 150.968,
+    "med": 150.561,
+    "dev": 0.407,
+    "din": 1.639,
+    "dout": -0.41,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "936": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 936,
+    "video": 935,
+    "band": 151.218,
+    "med": 150.604,
+    "dev": 0.614,
+    "din": 1.307,
+    "dout": -0.362,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "945": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 945,
+    "video": 944,
+    "band": 151.186,
+    "med": 150.772,
+    "dev": 0.415,
+    "din": 0.547,
+    "dout": -0.411,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "964": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 964,
+    "video": 963,
+    "band": 151.088,
+    "med": 150.641,
+    "dev": 0.447,
+    "din": 0.39,
+    "dout": -0.571,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "967": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 967,
+    "video": 966,
+    "band": 151.048,
+    "med": 150.496,
+    "dev": 0.552,
+    "din": 0.38,
+    "dout": -1.238,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "976": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 976,
+    "video": 975,
+    "band": 150.848,
+    "med": 150.243,
+    "dev": 0.605,
+    "din": 1.674,
+    "dout": -0.999,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "978": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 978,
+    "video": 977,
+    "band": 149.421,
+    "med": 150.243,
+    "dev": -0.822,
+    "din": -0.428,
+    "dout": 0.97,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "982": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 982,
+    "video": 981,
+    "band": 146.503,
+    "med": 150.37,
+    "dev": -3.867,
+    "din": -3.78,
+    "dout": 3.797,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 2.0
+   },
+   {
+    "png": 982,
+    "video": 981,
+    "band": 150.711,
+    "med": 150.37,
+    "dev": 0.341,
+    "din": 0.428,
+    "dout": -0.411,
+    "verdict": "PASS",
+    "try": 2,
+    "sec": 1.9
+   }
+  ]
+ },
+ "984": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 984,
+    "video": 983,
+    "band": 150.722,
+    "med": 150.302,
+    "dev": 0.421,
+    "din": 0.422,
+    "dout": -0.357,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1002": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1002,
+    "video": 1001,
+    "band": 150.501,
+    "med": 150.221,
+    "dev": 0.28,
+    "din": 0.343,
+    "dout": -0.374,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1007": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1007,
+    "video": 1006,
+    "band": 150.727,
+    "med": 150.221,
+    "dev": 0.506,
+    "din": 0.494,
+    "dout": -0.377,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1024": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1024,
+    "video": 1023,
+    "band": 150.54,
+    "med": 150.076,
+    "dev": 0.465,
+    "din": 1.806,
+    "dout": -0.43,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1027": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1027,
+    "video": 1026,
+    "band": 150.546,
+    "med": 150.075,
+    "dev": 0.471,
+    "din": 0.392,
+    "dout": -0.414,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1031": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1031,
+    "video": 1030,
+    "band": 150.442,
+    "med": 150.063,
+    "dev": 0.378,
+    "din": 0.413,
+    "dout": -0.401,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1033": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1033,
+    "video": 1032,
+    "band": 150.462,
+    "med": 150.075,
+    "dev": 0.386,
+    "din": 0.421,
+    "dout": -8.692,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1034": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1034,
+    "video": 1033,
+    "band": 150.442,
+    "med": 150.094,
+    "dev": 0.349,
+    "din": 2.872,
+    "dout": -0.379,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1054": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1054,
+    "video": 1053,
+    "band": 150.222,
+    "med": 149.935,
+    "dev": 0.286,
+    "din": 0.374,
+    "dout": -0.402,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1067": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1067,
+    "video": 1066,
+    "band": 147.906,
+    "med": 149.993,
+    "dev": -2.087,
+    "din": -2.143,
+    "dout": 2.115,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 2.0
+   },
+   {
+    "png": 1067,
+    "video": 1066,
+    "band": 150.422,
+    "med": 149.993,
+    "dev": 0.429,
+    "din": 0.373,
+    "dout": -0.401,
+    "verdict": "PASS",
+    "try": 2,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1071": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1071,
+    "video": 1070,
+    "band": 150.433,
+    "med": 149.993,
+    "dev": 0.441,
+    "din": 0.396,
+    "dout": -0.407,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1080": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1080,
+    "video": 1079,
+    "band": 150.376,
+    "med": 149.92,
+    "dev": 0.456,
+    "din": 0.463,
+    "dout": -0.391,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1083": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1083,
+    "video": 1082,
+    "band": 150.258,
+    "med": 149.898,
+    "dev": 0.36,
+    "din": 0.426,
+    "dout": -4.073,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1084": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1084,
+    "video": 1083,
+    "band": 150.25,
+    "med": 149.874,
+    "dev": 0.377,
+    "din": 4.825,
+    "dout": -0.368,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1100": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1100,
+    "video": 1099,
+    "band": 150.284,
+    "med": 149.81,
+    "dev": 0.475,
+    "din": 0.479,
+    "dout": -0.699,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1102": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1102,
+    "video": 1101,
+    "band": 150.288,
+    "med": 149.798,
+    "dev": 0.49,
+    "din": 0.703,
+    "dout": -0.478,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1107": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1107,
+    "video": 1106,
+    "band": 150.262,
+    "med": 149.808,
+    "dev": 0.454,
+    "din": 0.388,
+    "dout": -7.359,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1108": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1108,
+    "video": 1107,
+    "band": 150.253,
+    "med": 149.808,
+    "dev": 0.445,
+    "din": 4.51,
+    "dout": -0.463,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1112": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1112,
+    "video": 1111,
+    "band": 150.241,
+    "med": 149.775,
+    "dev": 0.466,
+    "din": 0.534,
+    "dout": -0.398,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1114": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1114,
+    "video": 1113,
+    "band": 150.23,
+    "med": 149.765,
+    "dev": 0.465,
+    "din": 0.387,
+    "dout": -0.4,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1132": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1132,
+    "video": 1131,
+    "band": 150.238,
+    "med": 149.805,
+    "dev": 0.432,
+    "din": 0.398,
+    "dout": -3.351,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1133": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1133,
+    "video": 1132,
+    "band": 150.239,
+    "med": 149.817,
+    "dev": 0.422,
+    "din": 6.753,
+    "dout": -4.189,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1134": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1134,
+    "video": 1133,
+    "band": 150.236,
+    "med": 149.817,
+    "dev": 0.419,
+    "din": 3.349,
+    "dout": -0.776,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1146": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1146,
+    "video": 1145,
+    "band": 150.326,
+    "med": 149.828,
+    "dev": 0.498,
+    "din": 0.4,
+    "dout": -0.545,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1183": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1183,
+    "video": 1182,
+    "band": 149.145,
+    "med": 149.751,
+    "dev": -0.606,
+    "din": -0.483,
+    "dout": 0.602,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1188": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1188,
+    "video": 1187,
+    "band": 150.12,
+    "med": 149.744,
+    "dev": 0.376,
+    "din": 2.113,
+    "dout": -0.306,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1193": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1193,
+    "video": 1192,
+    "band": 145.884,
+    "med": 149.733,
+    "dev": -3.849,
+    "din": -3.55,
+    "dout": 3.846,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 2.0
+   },
+   {
+    "png": 1193,
+    "video": 1192,
+    "band": 150.131,
+    "med": 149.733,
+    "dev": 0.397,
+    "din": 0.697,
+    "dout": -0.401,
+    "verdict": "PASS",
+    "try": 2,
+    "sec": 2.3
+   }
+  ]
+ },
+ "1202": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1202,
+    "video": 1201,
+    "band": 150.126,
+    "med": 149.63,
+    "dev": 0.496,
+    "din": 0.476,
+    "dout": -1.864,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1208": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1208,
+    "video": 1207,
+    "band": 150.018,
+    "med": 149.598,
+    "dev": 0.42,
+    "din": 0.577,
+    "dout": -0.409,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.2
+   }
+  ]
+ },
+ "1214": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1214,
+    "video": 1213,
+    "band": 150.191,
+    "med": 149.353,
+    "dev": 0.838,
+    "din": 0.45,
+    "dout": -0.658,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1216": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1216,
+    "video": 1215,
+    "band": 148.593,
+    "med": 149.27,
+    "dev": -0.677,
+    "din": -0.94,
+    "dout": 0.837,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1227": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1227,
+    "video": 1226,
+    "band": 149.504,
+    "med": 149.107,
+    "dev": 0.397,
+    "din": 0.381,
+    "dout": -1.214,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.2
+   }
+  ]
+ },
+ "1231": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1231,
+    "video": 1230,
+    "band": 149.087,
+    "med": 149.029,
+    "dev": 0.058,
+    "din": -0.016,
+    "dout": -0.163,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1235": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1235,
+    "video": 1234,
+    "band": 149.427,
+    "med": 148.992,
+    "dev": 0.436,
+    "din": 0.374,
+    "dout": -0.683,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1242": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1242,
+    "video": 1241,
+    "band": 149.381,
+    "med": 149.069,
+    "dev": 0.313,
+    "din": 0.389,
+    "dout": 0.276,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1261": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1261,
+    "video": 1260,
+    "band": 155.854,
+    "med": 155.135,
+    "dev": 0.719,
+    "din": 0.402,
+    "dout": -0.366,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.3
+   }
+  ]
+ },
+ "1271": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1271,
+    "video": 1270,
+    "band": 155.878,
+    "med": 155.503,
+    "dev": 0.374,
+    "din": 0.84,
+    "dout": -0.442,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1306": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1306,
+    "video": 1305,
+    "band": 155.854,
+    "med": 155.527,
+    "dev": 0.327,
+    "din": 0.351,
+    "dout": -0.363,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.2
+   }
+  ]
+ },
+ "1319": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1319,
+    "video": 1318,
+    "band": 155.904,
+    "med": 155.582,
+    "dev": 0.322,
+    "din": 0.35,
+    "dout": -0.346,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1337": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1337,
+    "video": 1336,
+    "band": 155.812,
+    "med": 155.496,
+    "dev": 0.315,
+    "din": 0.341,
+    "dout": -0.317,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1384": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1384,
+    "video": 1383,
+    "band": 155.864,
+    "med": 155.385,
+    "dev": 0.479,
+    "din": 0.424,
+    "dout": -0.482,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1398": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1398,
+    "video": 1397,
+    "band": 155.739,
+    "med": 155.382,
+    "dev": 0.357,
+    "din": 0.336,
+    "dout": -0.363,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1415": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1415,
+    "video": 1414,
+    "band": 155.726,
+    "med": 155.339,
+    "dev": 0.387,
+    "din": 0.405,
+    "dout": -0.412,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1435": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1435,
+    "video": 1434,
+    "band": 155.518,
+    "med": 155.245,
+    "dev": 0.273,
+    "din": 0.262,
+    "dout": -1.216,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1454": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1454,
+    "video": 1453,
+    "band": 155.489,
+    "med": 155.157,
+    "dev": 0.332,
+    "din": 0.353,
+    "dout": -0.371,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1476": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1476,
+    "video": 1475,
+    "band": 155.536,
+    "med": 155.001,
+    "dev": 0.535,
+    "din": 0.439,
+    "dout": -0.53,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1488": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1488,
+    "video": 1487,
+    "band": 155.359,
+    "med": 154.896,
+    "dev": 0.463,
+    "din": 0.462,
+    "dout": -0.45,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1516": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1516,
+    "video": 1515,
+    "band": 154.964,
+    "med": 154.543,
+    "dev": 0.42,
+    "din": 0.369,
+    "dout": -0.43,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1520": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1520,
+    "video": 1519,
+    "band": 154.939,
+    "med": 154.575,
+    "dev": 0.364,
+    "din": 0.392,
+    "dout": -0.384,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1544": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1544,
+    "video": 1543,
+    "band": 154.984,
+    "med": 154.565,
+    "dev": 0.419,
+    "din": 0.393,
+    "dout": -0.441,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1549": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1549,
+    "video": 1548,
+    "band": 155.011,
+    "med": 154.555,
+    "dev": 0.457,
+    "din": 0.446,
+    "dout": -0.451,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1553": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1553,
+    "video": 1552,
+    "band": 155.014,
+    "med": 154.544,
+    "dev": 0.47,
+    "din": 1.142,
+    "dout": -0.459,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1557": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1557,
+    "video": 1556,
+    "band": 155.015,
+    "med": 154.543,
+    "dev": 0.473,
+    "din": 0.46,
+    "dout": -0.471,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1569": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1569,
+    "video": 1568,
+    "band": 154.844,
+    "med": 154.341,
+    "dev": 0.502,
+    "din": 0.473,
+    "dout": -1.11,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1610": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1610,
+    "video": 1609,
+    "band": 154.674,
+    "med": 154.069,
+    "dev": 0.605,
+    "din": 0.627,
+    "dout": -0.591,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1619": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1619,
+    "video": 1618,
+    "band": 154.603,
+    "med": 153.993,
+    "dev": 0.611,
+    "din": 0.577,
+    "dout": -0.585,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1623": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1623,
+    "video": 1622,
+    "band": 154.568,
+    "med": 153.98,
+    "dev": 0.588,
+    "din": 1.261,
+    "dout": -0.588,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1639": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1639,
+    "video": 1638,
+    "band": 154.446,
+    "med": 153.878,
+    "dev": 0.568,
+    "din": 0.551,
+    "dout": -0.557,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1666": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1666,
+    "video": 1665,
+    "band": 154.49,
+    "med": 153.923,
+    "dev": 0.567,
+    "din": 0.516,
+    "dout": -0.552,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1674": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1674,
+    "video": 1673,
+    "band": 154.458,
+    "med": 153.879,
+    "dev": 0.579,
+    "din": 0.553,
+    "dout": -0.567,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1687": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1687,
+    "video": 1686,
+    "band": 154.045,
+    "med": 153.825,
+    "dev": 0.22,
+    "din": 0.62,
+    "dout": -0.227,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.6
+   }
+  ]
+ },
+ "1712": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1712,
+    "video": 1711,
+    "band": 154.286,
+    "med": 153.736,
+    "dev": 0.55,
+    "din": 0.546,
+    "dout": -1.039,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1722": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1722,
+    "video": 1721,
+    "band": 154.269,
+    "med": 153.812,
+    "dev": 0.457,
+    "din": 0.424,
+    "dout": -0.433,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1757": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1757,
+    "video": 1756,
+    "band": 154.049,
+    "med": 153.625,
+    "dev": 0.424,
+    "din": 0.383,
+    "dout": -4.245,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1758": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1758,
+    "video": 1757,
+    "band": 154.046,
+    "med": 153.625,
+    "dev": 0.422,
+    "din": 4.076,
+    "dout": -2.848,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1759": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1759,
+    "video": 1758,
+    "band": 154.114,
+    "med": 153.617,
+    "dev": 0.497,
+    "din": 4.31,
+    "dout": -0.419,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1810": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1810,
+    "video": 1809,
+    "band": 153.892,
+    "med": 153.482,
+    "dev": 0.41,
+    "din": 0.391,
+    "dout": -0.392,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1855": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1855,
+    "video": 1854,
+    "band": 153.673,
+    "med": 153.287,
+    "dev": 0.385,
+    "din": 1.185,
+    "dout": -0.342,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1864": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1864,
+    "video": 1863,
+    "band": 153.604,
+    "med": 153.275,
+    "dev": 0.329,
+    "din": 0.327,
+    "dout": -3.925,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "1865": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1865,
+    "video": 1864,
+    "band": 149.535,
+    "med": 153.275,
+    "dev": -3.74,
+    "din": 0.013,
+    "dout": 3.739,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 2.8
+   },
+   {
+    "png": 1865,
+    "video": 1864,
+    "band": 153.623,
+    "med": 153.275,
+    "dev": 0.348,
+    "din": 4.101,
+    "dout": -0.349,
+    "verdict": "PASS",
+    "try": 2,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1893": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1893,
+    "video": 1892,
+    "band": 153.478,
+    "med": 153.01,
+    "dev": 0.468,
+    "din": 0.171,
+    "dout": -2.215,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1908": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1908,
+    "video": 1907,
+    "band": 153.307,
+    "med": 152.986,
+    "dev": 0.322,
+    "din": 0.91,
+    "dout": -0.345,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "1910": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1910,
+    "video": 1909,
+    "band": 152.726,
+    "med": 152.989,
+    "dev": -0.263,
+    "din": -0.236,
+    "dout": 0.376,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.4
+   }
+  ]
+ },
+ "1916": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1916,
+    "video": 1915,
+    "band": 153.523,
+    "med": 153.137,
+    "dev": 0.385,
+    "din": 1.635,
+    "dout": -0.35,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1928": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1928,
+    "video": 1927,
+    "band": 153.56,
+    "med": 153.178,
+    "dev": 0.382,
+    "din": 0.379,
+    "dout": -1.048,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1939": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1939,
+    "video": 1938,
+    "band": 153.468,
+    "med": 153.124,
+    "dev": 0.344,
+    "din": 0.364,
+    "dout": -0.424,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1961": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1961,
+    "video": 1960,
+    "band": 153.534,
+    "med": 153.149,
+    "dev": 0.385,
+    "din": 0.385,
+    "dout": -0.367,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1972": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1972,
+    "video": 1971,
+    "band": 154.605,
+    "med": 154.225,
+    "dev": 0.38,
+    "din": 0.38,
+    "dout": -0.37,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1976": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1976,
+    "video": 1975,
+    "band": 154.835,
+    "med": 154.286,
+    "dev": 0.549,
+    "din": 0.525,
+    "dout": -0.403,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1987": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1987,
+    "video": 1986,
+    "band": 154.784,
+    "med": 154.399,
+    "dev": 0.386,
+    "din": 0.376,
+    "dout": -0.383,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "1995": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1995,
+    "video": 1994,
+    "band": 154.714,
+    "med": 154.332,
+    "dev": 0.381,
+    "din": 0.335,
+    "dout": -0.389,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1998": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1998,
+    "video": 1997,
+    "band": 154.689,
+    "med": 154.309,
+    "dev": 0.38,
+    "din": 0.349,
+    "dout": -4.062,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "1999": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 1999,
+    "video": 1998,
+    "band": 154.682,
+    "med": 154.306,
+    "dev": 0.376,
+    "din": 3.781,
+    "dout": -0.389,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "2025": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2025,
+    "video": 2024,
+    "band": 154.464,
+    "med": 153.987,
+    "dev": 0.477,
+    "din": 0.359,
+    "dout": -0.404,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "2037": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2037,
+    "video": 2036,
+    "band": 154.201,
+    "med": 153.85,
+    "dev": 0.351,
+    "din": 0.362,
+    "dout": -0.392,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "2039": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2039,
+    "video": 2038,
+    "band": 154.181,
+    "med": 153.85,
+    "dev": 0.331,
+    "din": 0.372,
+    "dout": -0.388,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "2072": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2072,
+    "video": 2071,
+    "band": 154.273,
+    "med": 153.875,
+    "dev": 0.399,
+    "din": 0.384,
+    "dout": -0.392,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "2075": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2075,
+    "video": 2074,
+    "band": 154.243,
+    "med": 153.849,
+    "dev": 0.395,
+    "din": 0.375,
+    "dout": -0.391,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "2102": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2102,
+    "video": 2101,
+    "band": 154.037,
+    "med": 153.651,
+    "dev": 0.385,
+    "din": 0.379,
+    "dout": -0.392,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.9
+   }
+  ]
+ },
+ "2111": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2111,
+    "video": 2110,
+    "band": 153.941,
+    "med": 153.487,
+    "dev": 0.454,
+    "din": 0.375,
+    "dout": -0.436,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "2156": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2156,
+    "video": 2155,
+    "band": 153.168,
+    "med": 152.806,
+    "dev": 0.361,
+    "din": 0.372,
+    "dout": -0.395,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "2172": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2172,
+    "video": 2171,
+    "band": 153.066,
+    "med": 152.659,
+    "dev": 0.407,
+    "din": 0.384,
+    "dout": -1.486,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "2211": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2211,
+    "video": 2210,
+    "band": 148.846,
+    "med": 152.215,
+    "dev": -3.37,
+    "din": -3.405,
+    "dout": 3.401,
+    "verdict": "WEDGE",
+    "try": 1,
+    "sec": 2.6
+   },
+   {
+    "png": 2211,
+    "video": 2210,
+    "band": 152.673,
+    "med": 152.215,
+    "dev": 0.458,
+    "din": 0.422,
+    "dout": -0.426,
+    "verdict": "PASS",
+    "try": 2,
+    "sec": 1.9
+   }
+  ]
+ },
+ "2236": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2236,
+    "video": 2235,
+    "band": 152.445,
+    "med": 152.091,
+    "dev": 0.355,
+    "din": 1.298,
+    "dout": -4.38,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.8
+   }
+  ]
+ },
+ "2237": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2237,
+    "video": 2236,
+    "band": 152.442,
+    "med": 152.087,
+    "dev": 0.356,
+    "din": 3.985,
+    "dout": -0.369,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "2245": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2245,
+    "video": 2244,
+    "band": 152.426,
+    "med": 152.005,
+    "dev": 0.421,
+    "din": 0.375,
+    "dout": -0.434,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "2289": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2289,
+    "video": 2288,
+    "band": 165.107,
+    "med": 164.291,
+    "dev": 0.815,
+    "din": 0.41,
+    "dout": -0.667,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.2
+   }
+  ]
+ },
+ "2367": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2367,
+    "video": 2366,
+    "band": 163.0,
+    "med": 162.654,
+    "dev": 0.346,
+    "din": 0.359,
+    "dout": -0.343,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.3
+   }
+  ]
+ },
+ "2447": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2447,
+    "video": 2446,
+    "band": 163.025,
+    "med": 162.679,
+    "dev": 0.346,
+    "din": 0.355,
+    "dout": -0.342,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.2
+   }
+  ]
+ },
+ "2464": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2464,
+    "video": 2463,
+    "band": 162.993,
+    "med": 162.642,
+    "dev": 0.35,
+    "din": 0.344,
+    "dout": -0.355,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "2487": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2487,
+    "video": 2486,
+    "band": 162.957,
+    "med": 162.606,
+    "dev": 0.351,
+    "din": 0.348,
+    "dout": -0.35,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "2493": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2493,
+    "video": 2492,
+    "band": 162.955,
+    "med": 162.606,
+    "dev": 0.349,
+    "din": 0.349,
+    "dout": -0.399,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.1
+   }
+  ]
+ },
+ "2534": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2534,
+    "video": 2533,
+    "band": 162.991,
+    "med": 162.635,
+    "dev": 0.356,
+    "din": 0.355,
+    "dout": -0.378,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 2.0
+   }
+  ]
+ },
+ "2547": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2547,
+    "video": 2546,
+    "band": 163.001,
+    "med": 162.627,
+    "dev": 0.374,
+    "din": 0.361,
+    "dout": -0.37,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.9
+   }
+  ]
+ },
+ "2673": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2673,
+    "video": 2672,
+    "band": 174.383,
+    "med": 171.151,
+    "dev": 3.232,
+    "din": 4.226,
+    "dout": -0.207,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.5
+   }
+  ]
+ },
+ "2683": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2683,
+    "video": 2682,
+    "band": 174.573,
+    "med": 174.259,
+    "dev": 0.314,
+    "din": 0.255,
+    "dout": -0.184,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.6
+   }
+  ]
+ },
+ "2692": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2692,
+    "video": 2691,
+    "band": 174.826,
+    "med": 174.551,
+    "dev": 0.275,
+    "din": 0.306,
+    "dout": -0.099,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.5
+   }
+  ]
+ },
+ "2717": {
+  "status": "PASS",
+  "attempts": [
+   {
+    "png": 2717,
+    "video": 2716,
+    "band": 175.538,
+    "med": 175.266,
+    "dev": 0.272,
+    "din": 0.203,
+    "dout": -0.2,
+    "verdict": "PASS",
+    "try": 1,
+    "sec": 1.5
+   }
+  ]
+ }
+}
